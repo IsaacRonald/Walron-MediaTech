@@ -97,82 +97,12 @@ Walron MediaTech is a fully-featured, premium online marketplace web application
 - **Surface**: #242526
 - **Text**: #E4E6EB
 
-## 📱 Converting to Android Application
 
-### Method 1: Using Android WebView (Simplest)
+### Progressive Web App (PWA)
 
-1. **Create Android Project in Android Studio**
-2. **Add WebView to your layout**:
-
-```xml
-<WebView
-    android:id="@+id/webview"
-    android:layout_width="match_parent"
-    android:layout_height="match_parent" />
-```
-
-3. **Configure WebView in MainActivity**:
-
-```java
-WebView webView = findViewById(R.id.webview);
-webView.getSettings().setJavaScriptEnabled(true);
-webView.getSettings().setDomStorageEnabled(true);
-webView.loadUrl("file:///android_asset/walron-mediatech.html");
-```
-
-4. **Place HTML file in `assets` folder**
-5. **Enable internet permission in AndroidManifest.xml**:
-
-```xml
-<uses-permission android:name="android.permission.INTERNET" />
-<uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
-```
-
-### Method 2: Using Cordova/PhoneGap
-
-```bash
-# Install Cordova
-npm install -g cordova
-
-# Create project
-cordova create WalronMediaTech com.walron.marketplace WalronMediaTech
-cd WalronMediaTech
-
-# Add Android platform
-cordova platform add android
-
-# Copy HTML file to www folder
-cp walron-mediatech.html www/index.html
-
-# Build APK
-cordova build android
-```
-
-### Method 3: Using Capacitor (Recommended for PWA)
-
-```bash
-# Install Capacitor
-npm install @capacitor/core @capacitor/cli
-
-# Initialize
-npx cap init WalronMediaTech com.walron.marketplace
-
-# Add Android
-npx cap add android
-
-# Copy web files
-npx cap copy
-
-# Open in Android Studio
-npx cap open android
-```
-
-### Method 4: Progressive Web App (PWA)
-
-The application is already PWA-ready! Just:
-1. Host the HTML file on a web server with HTTPS
-2. Users can "Add to Home Screen" on Android
-3. Works offline automatically
+The application is already PWA-ready! 
+  Users can "Add to Home Screen" on Android.
+  Works offline automatically.
 
 ## 🔐 Security Implementation
 
@@ -252,29 +182,6 @@ CREATE TABLE transactions (
     FOREIGN KEY (seller_id) REFERENCES users(id)
 );
 ```
-
-## 🚀 Deployment Options
-
-### 1. GitHub Pages (Free)
-- Host static HTML file
-- Enable HTTPS automatically
-- Perfect for demo/testing
-
-### 2. Firebase Hosting
-```bash
-firebase init hosting
-firebase deploy
-```
-
-### 3. Netlify (One-Click Deploy)
-- Drag and drop HTML file
-- Automatic HTTPS
-- CDN included
-
-### 4. Your Own Server
-- Apache/Nginx
-- Enable HTTPS with Let's Encrypt
-- Configure proper CORS headers
 
 ## 🔧 Customization
 
@@ -392,7 +299,7 @@ walron-mediatech/
    - Cordova for cross-platform
    - PWA for modern web app
 
-3. **Set Up Backend** (Optional but recommended)
+3. **Set Up Backend** 
    - Firebase, Supabase, or custom Node.js/PHP backend
    - Connect payment gateway APIs
    - Set up database
@@ -413,7 +320,22 @@ walron-mediatech/
 
 ## 📄 License
 
-This application is created for Walron MediaTech. All rights reserved.
+Copyright (c) 2026 Walugembe Ronald Isaac 
+
+All Rights Reserved.
+
+This source code and all associated files are the exclusive property of
+Walugembe Ronald Isaac.
+
+No part of this repository may be used, copied, modified, merged,
+published, distributed, sublicensed, or sold in any form or by any means
+without explicit written permission from the copyright holder.
+
+Viewing of the code is permitted for evaluation and review purposes only.
+
+Unauthorized use of this software is strictly prohibited.
+Contact us on +256759955382.
+
 
 ## 🎉 Features Checklist
 
@@ -436,6 +358,9 @@ This application is created for Walron MediaTech. All rights reserved.
 
 ## 🚀 Ready to Launch!
 
-Your Walron MediaTech marketplace is now ready! Simply open the HTML file in any modern browser to start using it. To convert to Android, follow the conversion methods above.
+ Walron MediaTech marketplace is now ready to be launched but will be hosted after integrating the payment APIs!
 
 **Happy Selling! 🛍️**
+
+## Author:
+Walugembe Ronald Isaac (walron)
